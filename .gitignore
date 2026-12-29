@@ -16,3 +16,5 @@ runtime_data/
 /tests/*
 !/tests/test_*.py
 .DS_Store
+.idea/
+.vscode/
